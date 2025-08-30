@@ -1,0 +1,10 @@
+# Ignora le cartelle di checkpoint dei notebook
+.ipynb_checkpoints
+
+# Ignora cache Python
+__pycache__
+.pyc
+
+/kernels
+/SWA_DATA_EAS1
+/SWA_DATA_EAS2
